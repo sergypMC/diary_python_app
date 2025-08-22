@@ -46,7 +46,7 @@
 
 ## 技术说明
 
-- **开发语言**：Python 3.x
+- **开发语言**：Python 3.11
 - **GUI框架**：Tkinter
 - **数据存储**：JSON格式（.drj文件）
 - **日志系统**：Python内置logging模块
